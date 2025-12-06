@@ -1,0 +1,4 @@
+Question,Answer
+Who are the users?,"Individuals seeking quick, accessible, and free resources for managing daily stress, improving mood, and promoting general mental wellness. Users are not in crisis but looking for proactive support.
+What core value does this site provide?,"It provides immediate, no-barrier access to actionable wellness techniques and positive, AI-generated support, serving as a simple, non-clinical digital companion.
+What important wellness topics should be included? (at least 4),"1. Breathing Exercises (e.g., box breathing, 4-7-8 method). 2. Daily Positivity/Affirmations. 3. Relaxation Tips (e.g., stretching, mindful eating). 4. Mental Health Awareness/Info (e.g., signs of burnout)."

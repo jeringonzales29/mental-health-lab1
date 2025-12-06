@@ -1,0 +1,10 @@
+ As a stressed user, I want to see a short, positive message on the Home page, so that I can feel an immediate lift in my mood.","Given I am on the Home page, When the page finishes loading, Then a random positive message is visible in the main section."
+ As a user seeking calm, I want to access a guided breathing exercise, so that I can quickly reduce my stress level.","Given I am on the Breathing Exercises page, When I click the ""Start Box Breathing"" button, Then a visual guide for the exercise (e.g., expanding/contracting circle) begins with a timer."
+ As a first-time visitor, I want to easily understand what the site offers, so that I know if it's worth my time.","Given I am on the Home page, When I scroll to the main content, Then I see clear headings and short descriptions for ""Breathing,"" ""Relaxation,"" and ""AI Support."""
+ As a user, I want to ask the AI for supportive advice on a dedicated page, so that I can receive a personalized, calming response.","Given I am on the AI Support Page, When I type ""I feel overwhelmed with work"" and press ""Generate,"" Then a compassionate, short response appears below the input box within 5 seconds."
+ As a user, I want to read simple relaxation tips, so that I can incorporate them into my daily routine.",
+ As a user, I want to navigate between different wellness topics easily, so that I don't waste time searching for content.",
+ As a mobile user, I want the website to look good and be readable on my phone, so that I can use it anywhere.",
+ As a user, I want to know where the AI advice comes from (HuggingFace), so that I trust the source.","Given I am on the AI Support Page, When I scroll to the bottom, Then I see a clear, small text attribution mentioning ""Powered by a HuggingFace Model."""
+ As a user, I want the website to load quickly, so that I can get my information without frustration.","Given I open the website URL, When the network connection is standard, Then the page fully loads within 3 seconds."
+ As a user, I want the text size to be easy on the eyes, so that I can read for a few minutes without strain.",
